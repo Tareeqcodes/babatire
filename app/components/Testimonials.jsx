@@ -5,28 +5,28 @@ import { useState } from 'react';
 
 const testimonials = [
   {
-    name: "Adebayo Johnson",
-    role: "Homeowner, Lagos",
+    name: "Hajiya Maimuna",
+    role: "Homeowner, Kano",
     content: "The dining set we purchased from Babatira has transformed our family meals. The craftsmanship is exceptional and it's held up perfectly with our three active kids.",
     rating: 5,
     image: "/9.webp",
   },
   {
-    name: "Chioma Okeke",
-    role: "Office Manager, Abuja",
+    name: "Alhaji Isyaku Muhammad",
+    role: "Office Manager, Kano",
     content: "We furnished our entire office with Babatira furniture and couldn't be happier. The ergonomic chairs have significantly improved our team's comfort and productivity.",
     rating: 4.5,
     image: "/9.webp",
   },
   {
-    name: "Emeka Nwankwo",
-    role: "Hotel Owner, Enugu",
+    name: "Alhaji Bashir shu'aibu",
+    role: "Hotel Owner, Kano",
     content: "For our boutique hotel, we needed custom furniture that would impress our guests. Babatira delivered beyond our expectations with unique, high-quality pieces.",
     rating: 5,
     image: "/9.webp",
   },
   {
-    name: 'James Okafor',
+    name: 'Ibrahim sale Barrister',
     role: 'Interior Designer',
     content: 'Working with Babatira has been a game-changer for my projects. Their craftsmanship and reliability are unmatched in the industry.',
     rating: 5,

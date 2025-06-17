@@ -42,10 +42,6 @@ export default function About() {
                   </div>
                 ))}
               </div>
-
-              <button className="group bg-white/10 backdrop-blur-sm border border-white/20 text-white px-8 py-4 rounded-full font-semibold hover:bg-white/20 transition-all duration-300 flex items-center gap-3">
-                Our Story <ArrowRight className="group-hover:translate-x-1 transition-transform" size={20} />
-              </button>
             </div>
 
             <div className="relative">

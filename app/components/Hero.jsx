@@ -1,6 +1,6 @@
 'use client'
 import { ArrowRight, Play } from 'lucide-react';
-
+import Link from 'next/link';
 
 
 export default function Hero() {
@@ -37,28 +37,22 @@ export default function Hero() {
                 </p>
     
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-6 pt-8">
-                  <button className="group relative bg-gradient-to-r from-amber-500 to-orange-500 text-black px-8 py-4 rounded-full font-bold text-lg hover:shadow-2xl hover:shadow-amber-500/25 transition-all duration-300 transform hover:scale-105">
+                  <Link href="#categories" className="group relative bg-gradient-to-r from-amber-500 to-orange-500 text-black px-8 py-4 rounded-full font-bold text-lg hover:shadow-2xl hover:shadow-amber-500/25 transition-all duration-300 transform hover:scale-105 cursor-pointer">
                     <span className="relative z-10 flex items-center gap-3">
                       Explore Collection <ArrowRight className="group-hover:translate-x-1 transition-transform" size={20} />
                     </span>
                     <div className="absolute inset-0 bg-gradient-to-r from-amber-400 to-orange-400 rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-300 blur"></div>
-                  </button>
+                  </Link>
     
-                  <button className="group flex items-center gap-3 text-white hover:text-amber-400 transition-colors duration-300">
+                  <Link href='#about' className="group flex items-center gap-3 text-white hover:text-amber-400 transition-colors duration-300 cursor-pointer">
                     <div className="w-12 h-12 rounded-full border-2 border-white/30 flex items-center justify-center group-hover:border-amber-400 transition-colors">
                       <Play size={16} className="ml-1" />
                     </div>
                     <span className="font-medium">Watch Our Story</span>
-                  </button>
+                  </Link>
                 </div>
               </div>
             </div>
-    
-            {/* Scroll Indicator */}
-            {/* <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 text-center">
-              <div className="text-gray-400 text-sm mb-2">Discover More</div>
-              <ChevronDown className="mx-auto animate-bounce text-amber-400" size={24} />
-            </div> */}
           </section>
   );
 }
